@@ -34,10 +34,10 @@ group = 'me.yourname'
 version = '1.0.0'
 
 ext {
-    minecraft_version = '26.3'
-    mcp_version = '20260918.230105'
+    minecraft_version = '26.4'
+    mcp_version = '20261208.100910'
     mappings_channel = 'official'
-    mappings_version = '26.3'
+    mappings_version = '26.4'
     spi_version = '8.0.0'
 }
 

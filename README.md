@@ -6,7 +6,7 @@ MCP-Reborn is an MCP (Mod Coder Pack) for Minecraft. Use it to make modded clien
 
 ### Supported versions
 
-1.13 to 26.3. Every Minecraft version has its own branch, and this one is for 26.3. To work on another version, switch to its branch.
+1.13 to 26.4. Every Minecraft version has its own branch, and this one is for 26.4. To work on another version, switch to its branch.
 
 ### Java
 
@@ -36,9 +36,9 @@ Gradle has to run on that JDK as well. In IntelliJ you set it under Settings > B
 
 ### Installing into the launcher
 
-1. Run the `installClient` task. It builds your client and puts it in the launcher's versions folder as `26.3-mcp`, json included.
+1. Run the `installClient` task. It builds your client and puts it in the launcher's versions folder as `26.4-mcp`, json included.
 
-2. Restart the launcher, go to Installations, make a new installation and pick `26.3-mcp` as its version.
+2. Restart the launcher, go to Installations, make a new installation and pick `26.4-mcp` as its version.
 
 To use a different name, pass `-PversionName=my_mod`. If your `.minecraft` folder isn't in the default place, point the task at it with `-PmcDir=/path/to/.minecraft`.
 
@@ -58,7 +58,7 @@ Decompiled OptiFine sources that fit MCP-Reborn are in [Hexeption/Optifine-SRC](
 
 1. Run `setup` on this branch first.
 
-2. Download the OptiFine source for 26.3 and extract it.
+2. Download the OptiFine source for 26.4 and extract it.
 
 3. Copy everything except the `assets` folder into `src/main/java`, replacing the files that are already there.
 
